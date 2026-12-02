@@ -19,14 +19,13 @@ Get available Android builds from the [GitHub Releases](https://github.com/itsme
 
 > Install APK files only from releases published by this repository. Android may ask you to allow installation from your browser or file manager.
 
-## Source code
+## Source code and license
 
-CUYAX is derived from [Mori](https://github.com/coflyn/Mori), which is licensed under the GNU General Public License v3.0. The CUYAX source repository is available at:
+CUYAX is derived from [Mori](https://github.com/coflyn/Mori), which is licensed under the GNU General Public License v3.0. The original copyright and license notices must be preserved.
 
-- [CUYAX Android source code](https://github.com/itsme-cuya/cuyax-android)
-- [GNU GPL v3.0 license](LICENSE)
+The CUYAX development repository is currently private, so the corresponding source for public APK releases has not yet been made available here. **No public APK release should be published until the exact corresponding source code and required GPL notices are publicly accessible.** This repository will be updated with the source location before the first public binary release.
 
-This repository is used for public project information and release distribution. The corresponding source code and applicable license notices are provided separately. Please review the source repository and license before redistributing modified builds.
+The full license text is available in [LICENSE](LICENSE).
 
 ## Report a bug
 
